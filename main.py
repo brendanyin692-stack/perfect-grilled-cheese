@@ -1,11 +1,8 @@
 from pathlib import Path
 
-ENTRY = (
-    "Coat two 3/4-inch sourdough slices with thin mayo, layer grated sharp "
-    "cheddar, Gruyere, and fontina, cook covered over low heat 4 min/side in "
-    "butter, and sear parmesan on each crust."
-)
+ENTRY = "Stack grated sharp cheddar and Gruyere in thick sourdough, brush outsides with mayo, cook on low 4 min/side (covered first side), then press Parm into the crust 30 sec/side for a lacy frico."
+
 out = Path("/output/entry.txt")
 out.parent.mkdir(parents=True, exist_ok=True)
-out.write_text(ENTRY + "\n", encoding="utf-8")
+out.write_text(ENTRY + "\n", encoding="ascii")
 print(ENTRY)
